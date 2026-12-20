@@ -17,7 +17,7 @@ import torch
 import transformers
 import yaml
 from torch.utils.data import DataLoader
-
+from importlib.metadata import version
 REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
@@ -36,7 +36,7 @@ def main() -> None:
     with open(REPO_ROOT / args.config, "r", encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
 
-    print(f"[1/5] Environment: transformers={transformers.__version__}, jiwer={jiwer.__version__}")
+    print(f"[1/5] Environment: transformers={transformers.__version__}, jiwer={version('jiwer')}")
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     print(f"      Device: {device}")
 
