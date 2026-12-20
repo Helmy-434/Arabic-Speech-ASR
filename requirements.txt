@@ -1,0 +1,10 @@
+# Core packages from Speech_context.md Section 5.
+# Intentionally excludes torch and torchaudio to preserve Colab/Kaggle CUDA installs.
+transformers==4.46.3
+sentencepiece
+soundfile
+jiwer==4.0.0
+gradio
+accelerate
+pyyaml
+numpy

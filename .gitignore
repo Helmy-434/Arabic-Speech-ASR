@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Arabic ASR project-specific ignores
+data/raw/
+data/wav/
+checkpoints/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.wav
+*.mp3
+*.flac
+*.safetensors
+*.pt
+!eval_demo/samples/*.wav
