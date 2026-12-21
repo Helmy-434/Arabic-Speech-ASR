@@ -1,7 +1,7 @@
 model:
   backend: huggingface_speecht5
   base_checkpoint: MBZUAI/artst_asr
-  checkpoint: checkpoints/run1/best       # or MBZUAI/artst_asr for zero-shot
+  checkpoint: models/best                # or MBZUAI/artst_asr for zero-shot
   transformers_version: "4.46.3"
   fallback_checkpoint: openai/whisper-small
 data:

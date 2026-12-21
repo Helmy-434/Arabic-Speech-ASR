@@ -122,7 +122,7 @@ model = SpeechT5ForSpeechToText.from_pretrained(checkpoint).to(device)
 model:
   backend: huggingface_speecht5
   base_checkpoint: MBZUAI/artst_asr
-  checkpoint: checkpoints/run1/best       # or MBZUAI/artst_asr for zero-shot
+  checkpoint: models/best                # or MBZUAI/artst_asr for zero-shot
   transformers_version: "4.46.3"
   fallback_checkpoint: openai/whisper-small
 data:
@@ -175,7 +175,7 @@ def transcribe(audio_path: str, checkpoint: str | None = None) -> dict:
 
 ```json
 {
-  "checkpoint": "checkpoints/run1/best",
+  "checkpoint": "models/best",
   "num_samples": 1200,
   "wer": 0.182,
   "cer": 0.084,

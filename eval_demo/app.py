@@ -1,5 +1,3 @@
-"""Gradio demo for recording or uploading Arabic speech and viewing its transcript."""
-
 from __future__ import annotations
 
 import argparse
