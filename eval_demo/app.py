@@ -223,6 +223,11 @@ def build_demo(default_checkpoint: str | None = None) -> gr.Blocks:
         "type": "filepath",
         "label": "Record or upload speech",
     }
+    # Microphone recordings can arrive in browser-specific formats (for
+    # example WebM/Opus). Normalize them before run_transcription checks the
+    # suffix and passes the file to soundfile/model preprocessing.
+    if "format" in audio_parameters:
+        audio_options["format"] = "wav"
 
     textbox_parameters = inspect.signature(gr.Textbox).parameters
     textbox_options: dict[str, Any] = {
